@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+        <!-- action é o atributo que vai receber o local para onde os dados serao enviados quando o formulario for submitado -->
+         <!-- method é a forma como ele sera enviado podendo ser get e post. GET envia atraves da URL e POST envia "por baixo dos pasno" sem expor os dados -->
+          <!-- Atributos do campo input
+            required - O campo é obrigatorio
+            readonly - Campo apenas de leitura
+            disabled - Campo desabilitado
+            hidden - CAmpo invisivel
+            max-lenght - Quantidade maxima de caracteres
+            min-lenght - Quantidade minima de caracteres
+            placeholder - Rotulo do input, dica do que inserir no campo 
+            checked - Para deixar o input radio ou checkbox ja pre selecionado
+          -->
+        <form action="submit.html" method="post" >
+
+            <fieldset>
+                <div>
+                <!-- label é a tag que referencia o input, a que input ele pertence. for é pra qual id esse label pertence -->
+                <label for="nomeId"> Nome completo: </label>
+                <!-- name - É o que o backend vai usar para pegar o valor que foi informado no campo -->
+                 <!-- id - é para identificar o campo unico e referencia o labeç -->
+                <input type="text" name="nome" id="nomeId" placeholder="Nome completo" required >
+            </div>
+
+            <div>
+                <label for="emailId"> Email: </label>
+                <input type="email" name="email" id="emailId" value="victor@gmail.com" disabled >
+            </div>
+
+            <div>
+                <label for="data_nasc_id"> Data de nascimento </label>
+                <input type="date" name="dataNasc" id="dataNascId">
+            </div>
+
+            <div>
+                <label for="arquivo_id">Insira o PDF</label>
+                <input type="file" name="arquivo" id="arquivo_id">
+            </div>
+
+            <div>
+                <label for="senhaId">Senha</label>
+                <input type="password" name="senha" id="senhaId" maxlength="10" minlength="3"  >
+            </div>
+
+            <div>
+                <input type="time" name="" id="">
+            </div>
+
+            <!-- inputs do tipo radio e checkbox tem uma particularidade. O campo name é o que vai referenciar esse grupo como sendo a mesma coisa. O que sera enviado para o backend é o atributo value -->
+
+            <div>
+                <label for="">Manha</label>
+                <input type="radio" name="turno" id="" value="matutino" checked>
+                <label for="">Tarde</label>
+                <input type="radio" name="turno" id="" value="vespertino">
+                <label for="">Noite</label>
+                <input type="radio" name="turno" id="" value="nortuno">
+            </div>
+
+            <div>
+                <label for="">PHP</label>
+                <input type="checkbox" name="linguagens" id="" value="php" >
+                <label for="">Javscript</label>
+                <input type="checkbox" name="linguagens" id="" value="javascript">
+                <label for="">Java</label>
+                <input type="checkbox" name="linguagens" id="" value="java">
+            </div>
+
+            <select name="times" id="">
+                <option value="" hidden>Selecione um time</option>
+                <option value="flamengo"> Flamengo </option>
+                <option value="cruzeiro"> Cruzeiro </option>
+                <option value="botafogo"> Botafogo </option>
+                <option value="sao pualo"> Sao Paulo </option>
+            </select>
+
+            <div>
+                <p>Fale sobre voce</p>
+                 <textarea name="sobrevc" id="">
+            
+                </textarea>
+            </div>
+
+            <div>
+                <input type="submit" value="Cadastrar">
+            </div>
+           
+            </fieldset>
+            
+
+        </form>
+
+
+</body>
+</html>

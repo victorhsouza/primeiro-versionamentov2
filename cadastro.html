@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        @font-face {
+            font-family: font-starwars ;
+            src: url(Starjedi.ttf);
+        }
+
+        body{
+           /* background: #2A7B9B;
+            background: linear-gradient(5deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(93, 200, 131, 1) 45%, rgba(237, 221, 83, 1) 100%); */
+            background-color: black;
+            background-image: url(darthvader.webp);
+            background-size: 100vw;
+            background-repeat: no-repeat;
+            background-position: ;
+            font-family: font-starwars;
+        }
+        form{
+            /* border: 1px solid black; */
+            width: 500px;
+            height: 450px;
+           display: flex;
+           flex-direction: column;
+           justify-content: center;
+           align-items: center;
+           padding: 20px;
+           background-color: white;
+           border-radius: 10px;
+           position: absolute;
+           top: 45%;
+           left: 30%;
+           transform: translate(-50%, -50%);
+        }
+
+        input{
+            border: 1px solid black);
+            width: 95.7%;
+            padding: 8px;
+            outline: none;
+        }
+
+        #botao{
+            margin-top: 30px;
+            background: linear-gradient(5deg,rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(93, 200, 131, 1) 45%, rgba(237, 221, 83, 1) 100%);
+            color: white;
+            font-size: 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        #botao:hover{
+            opacity: 0.8;
+        }
+
+        .form{
+            /* border: 1px solid black; */
+            width: 100%;
+            
+        }
+
+        .div-input{
+            margin-bottom: 20px;
+        }
+     
+    </style>
+</head>
+<body>
+    <form action="" method="">
+        <h1>Cadastro de Clientes</h1>
+
+        <div class="form">
+            <div class="div-input">
+                <label for="nome">Nome</label>
+                <input type="text" name="" id="nome">
+            </div>
+
+            <div class="div-input">
+                <label for="endereco">Endereço</label>
+                <input type="text" name="" id="endereco">
+            </div>
+
+            <div class="div-input">
+                <label for="">Email</label>
+                <input type="text" name="" id="email">
+            </div>
+
+            <div class="div-input">
+                <label for="">Fone</label>
+                <input type="text" name="" id="fone">
+            </div>
+
+            <div class="div-input">
+                <input type="submit" value="Cadastrar" id="botao">
+            </div>
+        </div>
+        
+    </form>
+</body>
+</html>
